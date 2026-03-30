@@ -2,7 +2,7 @@
 eip: xxxx
 title: Smart Batching
 description: A smart account batch encoding where each parameter is resolved at execution time from on-chain state, with inline constraints that enable dynamic transactions and predicate-gated cross-chain orchestration.
-author: Mislav Javor (@oxshaman), Filip Dujmušić (@fichiokaku), Filipp Makarov (), Venkatesh Rajendran (@vr16x)
+author: Mislav Javor (@oxshaman), Filip Dujmušić (@fichiokaku), Filipp Makarov (@filmakarov), Venkatesh Rajendran (@vr16x)
 discussions-to: TBD
 status: Draft
 type: Standards Track
